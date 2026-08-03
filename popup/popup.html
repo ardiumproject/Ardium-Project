@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="popup.css" />
+    <title>Fırsat Merkezim</title>
+  </head>
+  <body>
+    <main>
+      <h1>Fırsat Merkezim</h1>
+      <p class="hint">Açık sekmedeki görünür ilanları topla, kontrol et ve dışa aktar.</p>
+      <button id="collect">İlanları Topla</button>
+      <div class="actions">
+        <button id="downloadJson">JSON indir</button>
+        <button id="downloadCsv">CSV indir</button>
+        <button id="clear">Temizle</button>
+      </div>
+      <p id="status" role="status">Hazır.</p>
+      <section>
+        <h2>Kaydedilenler (<span id="count">0</span>)</h2>
+        <ul id="results"></ul>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
